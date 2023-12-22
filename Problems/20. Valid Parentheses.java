@@ -41,7 +41,6 @@ class Solution {
             }
         }
 
-        // Check Empty Stack
         return (stack.isEmpty());
 
     }

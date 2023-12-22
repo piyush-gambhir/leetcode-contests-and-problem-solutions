@@ -14,7 +14,7 @@ class Solution {
                 stack.add(s);
         }
         String ans = "";
-        for (String i : stack) {
+        for (String i : stack) {    
             ans += "/" + i;
         }
         return ans.isEmpty() ? "/" : ans;
